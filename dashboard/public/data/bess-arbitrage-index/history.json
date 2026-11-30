@@ -1,34 +1,10 @@
 {
   "claim_boundary": "public_bess_arbitrage_index_not_market_execution",
-  "generated_at": "2026-11-29T08:38:23.874061+00:00",
+  "generated_at": "2026-11-30T05:38:39.464329+00:00",
   "market_execution_enabled": false,
   "proposed_bid_status": "not_emitted",
   "row_count": 180,
   "rows": [
-    {
-      "claim_boundary": "public_bess_arbitrage_index_not_market_execution",
-      "delivery_date": "2026-08-30",
-      "equivalent_full_cycles": 1.347293,
-      "generated_at": "2026-08-31T08:47:10.576160+00:00",
-      "label": "100 kW / 215 kWh C&I pack",
-      "market_execution_enabled": false,
-      "net_value_uah": 1404.514269,
-      "normalized_uah_per_mwh_capacity": 6532.624507,
-      "preset_id": "bess_100kw_215kwh",
-      "throughput_mwh": 0.579336
-    },
-    {
-      "claim_boundary": "public_bess_arbitrage_index_not_market_execution",
-      "delivery_date": "2026-08-30",
-      "equivalent_full_cycles": 1.351174,
-      "generated_at": "2026-08-31T08:47:10.576160+00:00",
-      "label": "500 kW / 1 MWh C&I pack",
-      "market_execution_enabled": false,
-      "net_value_uah": 6552.388431,
-      "normalized_uah_per_mwh_capacity": 6552.388431,
-      "preset_id": "bess_500kw_1mwh",
-      "throughput_mwh": 2.702347
-    },
     {
       "claim_boundary": "public_bess_arbitrage_index_not_market_execution",
       "delivery_date": "2026-08-31",
@@ -2164,6 +2140,30 @@
       "normalized_uah_per_mwh_capacity": 7396.666028,
       "preset_id": "bess_500kw_1mwh",
       "throughput_mwh": 3.745824
+    },
+    {
+      "claim_boundary": "public_bess_arbitrage_index_not_market_execution",
+      "delivery_date": "2026-11-29",
+      "equivalent_full_cycles": 1.351172,
+      "generated_at": "2026-11-30T05:38:39.464329+00:00",
+      "label": "100 kW / 215 kWh C&I pack",
+      "market_execution_enabled": false,
+      "net_value_uah": 1648.046013,
+      "normalized_uah_per_mwh_capacity": 7665.330293,
+      "preset_id": "bess_100kw_215kwh",
+      "throughput_mwh": 0.581004
+    },
+    {
+      "claim_boundary": "public_bess_arbitrage_index_not_market_execution",
+      "delivery_date": "2026-11-29",
+      "equivalent_full_cycles": 1.351174,
+      "generated_at": "2026-11-30T05:38:39.464329+00:00",
+      "label": "500 kW / 1 MWh C&I pack",
+      "market_execution_enabled": false,
+      "net_value_uah": 7675.97145,
+      "normalized_uah_per_mwh_capacity": 7675.97145,
+      "preset_id": "bess_500kw_1mwh",
+      "throughput_mwh": 2.702347
     }
   ],
   "schema_version": "ukraine_bess_arbitrage_index_history.v1"
