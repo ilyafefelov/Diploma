@@ -1,12 +1,12 @@
 {
   "claim_boundary": "public_forecast_challenge_not_market_execution",
-  "generated_at": "2026-12-04T08:38:51.170109+00:00",
+  "generated_at": "2026-12-05T05:37:14.971343+00:00",
   "market_execution_enabled": false,
   "models": [
     {
       "backend_status": "materialized",
       "claim_boundary": "public_forecast_challenge_not_market_execution",
-      "forecast_generated_at": "2026-12-04T08:38:51.170109+00:00",
+      "forecast_generated_at": "2026-12-05T05:37:14.971343+00:00",
       "label": "Strict similar-day baseline",
       "leakage_check_status": "source_timestamp_before_target",
       "market_execution_enabled": false,
@@ -15,183 +15,183 @@
       "point_in_time_status": "generated_before_target_publication",
       "points": [
         {
-          "forecast_price_uah_mwh": 14000.0,
+          "forecast_price_uah_mwh": 14972.98,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T00:00:00",
-          "timestamp": "2026-12-05T00:00:00"
+          "source_timestamp": "2026-11-29T00:00:00",
+          "timestamp": "2026-12-06T00:00:00"
         },
         {
-          "forecast_price_uah_mwh": 7500.0,
+          "forecast_price_uah_mwh": 9623.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T01:00:00",
-          "timestamp": "2026-12-05T01:00:00"
-        },
-        {
-          "forecast_price_uah_mwh": 6300.0,
-          "leakage_check_status": "source_timestamp_before_target",
-          "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T02:00:00",
-          "timestamp": "2026-12-05T02:00:00"
-        },
-        {
-          "forecast_price_uah_mwh": 4200.0,
-          "leakage_check_status": "source_timestamp_before_target",
-          "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T03:00:00",
-          "timestamp": "2026-12-05T03:00:00"
-        },
-        {
-          "forecast_price_uah_mwh": 4200.0,
-          "leakage_check_status": "source_timestamp_before_target",
-          "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T04:00:00",
-          "timestamp": "2026-12-05T04:00:00"
-        },
-        {
-          "forecast_price_uah_mwh": 4800.0,
-          "leakage_check_status": "source_timestamp_before_target",
-          "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T05:00:00",
-          "timestamp": "2026-12-05T05:00:00"
-        },
-        {
-          "forecast_price_uah_mwh": 5890.0,
-          "leakage_check_status": "source_timestamp_before_target",
-          "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T06:00:00",
-          "timestamp": "2026-12-05T06:00:00"
-        },
-        {
-          "forecast_price_uah_mwh": 7500.0,
-          "leakage_check_status": "source_timestamp_before_target",
-          "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T07:00:00",
-          "timestamp": "2026-12-05T07:00:00"
-        },
-        {
-          "forecast_price_uah_mwh": 10256.84,
-          "leakage_check_status": "source_timestamp_before_target",
-          "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T08:00:00",
-          "timestamp": "2026-12-05T08:00:00"
+          "source_timestamp": "2026-11-29T01:00:00",
+          "timestamp": "2026-12-06T01:00:00"
         },
         {
           "forecast_price_uah_mwh": 5900.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T09:00:00",
-          "timestamp": "2026-12-05T09:00:00"
+          "source_timestamp": "2026-11-29T02:00:00",
+          "timestamp": "2026-12-06T02:00:00"
+        },
+        {
+          "forecast_price_uah_mwh": 3490.0,
+          "leakage_check_status": "source_timestamp_before_target",
+          "point_in_time_status": "generated_before_target_publication",
+          "source_timestamp": "2026-11-29T03:00:00",
+          "timestamp": "2026-12-06T03:00:00"
+        },
+        {
+          "forecast_price_uah_mwh": 3500.0,
+          "leakage_check_status": "source_timestamp_before_target",
+          "point_in_time_status": "generated_before_target_publication",
+          "source_timestamp": "2026-11-29T04:00:00",
+          "timestamp": "2026-12-06T04:00:00"
+        },
+        {
+          "forecast_price_uah_mwh": 4200.0,
+          "leakage_check_status": "source_timestamp_before_target",
+          "point_in_time_status": "generated_before_target_publication",
+          "source_timestamp": "2026-11-29T05:00:00",
+          "timestamp": "2026-12-06T05:00:00"
+        },
+        {
+          "forecast_price_uah_mwh": 5880.0,
+          "leakage_check_status": "source_timestamp_before_target",
+          "point_in_time_status": "generated_before_target_publication",
+          "source_timestamp": "2026-11-29T06:00:00",
+          "timestamp": "2026-12-06T06:00:00"
         },
         {
           "forecast_price_uah_mwh": 5890.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T10:00:00",
-          "timestamp": "2026-12-05T10:00:00"
+          "source_timestamp": "2026-11-29T07:00:00",
+          "timestamp": "2026-12-06T07:00:00"
         },
         {
           "forecast_price_uah_mwh": 5890.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T11:00:00",
-          "timestamp": "2026-12-05T11:00:00"
+          "source_timestamp": "2026-11-29T08:00:00",
+          "timestamp": "2026-12-06T08:00:00"
         },
         {
           "forecast_price_uah_mwh": 5890.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T12:00:00",
-          "timestamp": "2026-12-05T12:00:00"
+          "source_timestamp": "2026-11-29T09:00:00",
+          "timestamp": "2026-12-06T09:00:00"
         },
         {
-          "forecast_price_uah_mwh": 5890.0,
+          "forecast_price_uah_mwh": 5880.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T13:00:00",
-          "timestamp": "2026-12-05T13:00:00"
+          "source_timestamp": "2026-11-29T10:00:00",
+          "timestamp": "2026-12-06T10:00:00"
         },
         {
-          "forecast_price_uah_mwh": 7500.0,
+          "forecast_price_uah_mwh": 5870.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T14:00:00",
-          "timestamp": "2026-12-05T14:00:00"
+          "source_timestamp": "2026-11-29T11:00:00",
+          "timestamp": "2026-12-06T11:00:00"
         },
         {
-          "forecast_price_uah_mwh": 11407.0,
+          "forecast_price_uah_mwh": 5870.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T15:00:00",
-          "timestamp": "2026-12-05T15:00:00"
+          "source_timestamp": "2026-11-29T12:00:00",
+          "timestamp": "2026-12-06T12:00:00"
         },
         {
-          "forecast_price_uah_mwh": 9990.0,
+          "forecast_price_uah_mwh": 5880.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T16:00:00",
-          "timestamp": "2026-12-05T16:00:00"
+          "source_timestamp": "2026-11-29T13:00:00",
+          "timestamp": "2026-12-06T13:00:00"
         },
         {
-          "forecast_price_uah_mwh": 9990.0,
+          "forecast_price_uah_mwh": 6300.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T17:00:00",
-          "timestamp": "2026-12-05T17:00:00"
+          "source_timestamp": "2026-11-29T14:00:00",
+          "timestamp": "2026-12-06T14:00:00"
         },
         {
-          "forecast_price_uah_mwh": 9990.0,
+          "forecast_price_uah_mwh": 10890.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T18:00:00",
-          "timestamp": "2026-12-05T18:00:00"
+          "source_timestamp": "2026-11-29T15:00:00",
+          "timestamp": "2026-12-06T15:00:00"
         },
         {
-          "forecast_price_uah_mwh": 9990.0,
+          "forecast_price_uah_mwh": 11090.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T19:00:00",
-          "timestamp": "2026-12-05T19:00:00"
+          "source_timestamp": "2026-11-29T16:00:00",
+          "timestamp": "2026-12-06T16:00:00"
         },
         {
-          "forecast_price_uah_mwh": 8000.0,
+          "forecast_price_uah_mwh": 11090.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T20:00:00",
-          "timestamp": "2026-12-05T20:00:00"
+          "source_timestamp": "2026-11-29T17:00:00",
+          "timestamp": "2026-12-06T17:00:00"
         },
         {
-          "forecast_price_uah_mwh": 7440.0,
+          "forecast_price_uah_mwh": 11100.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T21:00:00",
-          "timestamp": "2026-12-05T21:00:00"
+          "source_timestamp": "2026-11-29T18:00:00",
+          "timestamp": "2026-12-06T18:00:00"
         },
         {
-          "forecast_price_uah_mwh": 6500.0,
+          "forecast_price_uah_mwh": 10900.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T22:00:00",
-          "timestamp": "2026-12-05T22:00:00"
+          "source_timestamp": "2026-11-29T19:00:00",
+          "timestamp": "2026-12-06T19:00:00"
+        },
+        {
+          "forecast_price_uah_mwh": 9945.58,
+          "leakage_check_status": "source_timestamp_before_target",
+          "point_in_time_status": "generated_before_target_publication",
+          "source_timestamp": "2026-11-29T20:00:00",
+          "timestamp": "2026-12-06T20:00:00"
+        },
+        {
+          "forecast_price_uah_mwh": 7650.0,
+          "leakage_check_status": "source_timestamp_before_target",
+          "point_in_time_status": "generated_before_target_publication",
+          "source_timestamp": "2026-11-29T21:00:00",
+          "timestamp": "2026-12-06T21:00:00"
+        },
+        {
+          "forecast_price_uah_mwh": 7050.55,
+          "leakage_check_status": "source_timestamp_before_target",
+          "point_in_time_status": "generated_before_target_publication",
+          "source_timestamp": "2026-11-29T22:00:00",
+          "timestamp": "2026-12-06T22:00:00"
         },
         {
           "forecast_price_uah_mwh": 5990.0,
           "leakage_check_status": "source_timestamp_before_target",
           "point_in_time_status": "generated_before_target_publication",
-          "source_timestamp": "2026-11-28T23:00:00",
-          "timestamp": "2026-12-05T23:00:00"
+          "source_timestamp": "2026-11-29T23:00:00",
+          "timestamp": "2026-12-06T23:00:00"
         }
       ],
       "quality_boundary": "ranked_baseline",
-      "target_delivery_date": "2026-12-05",
-      "training_cutoff": "2026-12-04T23:00:00+00:00"
+      "target_delivery_date": "2026-12-06",
+      "training_cutoff": "2026-12-05T23:00:00+00:00"
     },
     {
       "backend_status": "blocked",
       "blocker": "model_not_materialized_in_this_public_snapshot",
       "claim_boundary": "public_forecast_challenge_not_market_execution",
-      "forecast_generated_at": "2026-12-04T08:38:51.170109+00:00",
+      "forecast_generated_at": "2026-12-05T05:37:14.971343+00:00",
       "label": "NBEATSx public challenge",
       "leakage_check_status": "not_ranked",
       "market_execution_enabled": false,
@@ -200,14 +200,14 @@
       "point_in_time_status": "not_materialized",
       "points": [],
       "quality_boundary": "experimental_not_ranked",
-      "target_delivery_date": "2026-12-05",
-      "training_cutoff": "2026-12-04T23:00:00+00:00"
+      "target_delivery_date": "2026-12-06",
+      "training_cutoff": "2026-12-05T23:00:00+00:00"
     },
     {
       "backend_status": "blocked",
       "blocker": "model_not_materialized_in_this_public_snapshot",
       "claim_boundary": "public_forecast_challenge_not_market_execution",
-      "forecast_generated_at": "2026-12-04T08:38:51.170109+00:00",
+      "forecast_generated_at": "2026-12-05T05:37:14.971343+00:00",
       "label": "TFT public challenge",
       "leakage_check_status": "not_ranked",
       "market_execution_enabled": false,
@@ -216,8 +216,8 @@
       "point_in_time_status": "not_materialized",
       "points": [],
       "quality_boundary": "experimental_not_ranked",
-      "target_delivery_date": "2026-12-05",
-      "training_cutoff": "2026-12-04T23:00:00+00:00"
+      "target_delivery_date": "2026-12-06",
+      "training_cutoff": "2026-12-05T23:00:00+00:00"
     }
   ],
   "proposed_bid_status": "not_emitted",
@@ -225,7 +225,7 @@
   "source": {
     "history_row_count": 240,
     "source_scope": "source_backed_observed_oree_history_only",
-    "training_cutoff": "2026-12-04T23:00:00+00:00"
+    "training_cutoff": "2026-12-05T23:00:00+00:00"
   },
-  "target_delivery_date": "2026-12-05"
+  "target_delivery_date": "2026-12-06"
 }
