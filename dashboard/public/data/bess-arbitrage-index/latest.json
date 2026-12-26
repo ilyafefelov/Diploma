@@ -1,6 +1,6 @@
 {
   "claim_boundary": "public_bess_arbitrage_index_not_market_execution",
-  "generated_at": "2026-12-25T08:38:48.437135+00:00",
+  "generated_at": "2026-12-26T05:36:57.762118+00:00",
   "governance": {
     "calculation_scope": "generic_physical_bess_analytical_read_model",
     "enforced_constraints": [
@@ -63,8 +63,8 @@
           "soc_before_mwh": 0.1075,
           "step_index": 0,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T00:00:00",
-          "volume_mwh": 2938.3
+          "timestamp": "2026-12-25T00:00:00",
+          "volume_mwh": 2661.0
         },
         {
           "charge_mw": 0.0,
@@ -73,13 +73,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6975.0,
+          "price_uah_mwh": 6285.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 1,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T01:00:00",
-          "volume_mwh": 2577.1
+          "timestamp": "2026-12-25T01:00:00",
+          "volume_mwh": 2600.4
         },
         {
           "charge_mw": 0.0,
@@ -88,13 +88,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6375.0,
+          "price_uah_mwh": 6280.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 2,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T02:00:00",
-          "volume_mwh": 2443.4
+          "timestamp": "2026-12-25T02:00:00",
+          "volume_mwh": 2404.0
         },
         {
           "charge_mw": 0.0,
@@ -103,13 +103,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6375.0,
+          "price_uah_mwh": 6280.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 3,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T03:00:00",
-          "volume_mwh": 2360.2
+          "timestamp": "2026-12-25T03:00:00",
+          "volume_mwh": 2249.7
         },
         {
           "charge_mw": 0.0,
@@ -118,13 +118,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6375.0,
+          "price_uah_mwh": 6280.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 4,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T04:00:00",
-          "volume_mwh": 2380.2
+          "timestamp": "2026-12-25T04:00:00",
+          "volume_mwh": 2275.9
         },
         {
           "charge_mw": 0.0,
@@ -133,13 +133,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6375.0,
+          "price_uah_mwh": 6280.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 5,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T05:00:00",
-          "volume_mwh": 2572.3
+          "timestamp": "2026-12-25T05:00:00",
+          "volume_mwh": 2362.9
         },
         {
           "charge_mw": 0.0,
@@ -148,13 +148,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6875.0,
+          "price_uah_mwh": 6285.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 6,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T06:00:00",
-          "volume_mwh": 2880.6
+          "timestamp": "2026-12-25T06:00:00",
+          "volume_mwh": 2635.2
         },
         {
           "charge_mw": 0.0,
@@ -163,13 +163,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6875.0,
+          "price_uah_mwh": 6285.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 7,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T07:00:00",
-          "volume_mwh": 2985.6
+          "timestamp": "2026-12-25T07:00:00",
+          "volume_mwh": 2941.1
         },
         {
           "charge_mw": 0.0,
@@ -178,13 +178,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6885.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 8,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T08:00:00",
-          "volume_mwh": 3478.5
+          "timestamp": "2026-12-25T08:00:00",
+          "volume_mwh": 3328.3
         },
         {
           "charge_mw": 0.0,
@@ -193,13 +193,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6885.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 9,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T09:00:00",
-          "volume_mwh": 3720.2
+          "timestamp": "2026-12-25T09:00:00",
+          "volume_mwh": 3491.3
         },
         {
           "charge_mw": 0.0,
@@ -208,13 +208,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 7980.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 10,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T10:00:00",
-          "volume_mwh": 3718.8
+          "timestamp": "2026-12-25T10:00:00",
+          "volume_mwh": 3508.5
         },
         {
           "charge_mw": 0.0,
@@ -223,13 +223,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 7975.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 11,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T11:00:00",
-          "volume_mwh": 3610.6
+          "timestamp": "2026-12-25T11:00:00",
+          "volume_mwh": 3524.9
         },
         {
           "charge_mw": 0.0,
@@ -238,13 +238,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 7975.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 12,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T12:00:00",
-          "volume_mwh": 3594.9
+          "timestamp": "2026-12-25T12:00:00",
+          "volume_mwh": 3365.3
         },
         {
           "charge_mw": 0.0,
@@ -253,13 +253,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 7975.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 13,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T13:00:00",
-          "volume_mwh": 3549.8
+          "timestamp": "2026-12-25T13:00:00",
+          "volume_mwh": 3403.7
         },
         {
           "charge_mw": 0.0,
@@ -268,13 +268,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6885.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 14,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T14:00:00",
-          "volume_mwh": 3551.2
+          "timestamp": "2026-12-25T14:00:00",
+          "volume_mwh": 3443.3
         },
         {
           "charge_mw": 0.0,
@@ -283,13 +283,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 15,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T15:00:00",
-          "volume_mwh": 3549.1
+          "timestamp": "2026-12-25T15:00:00",
+          "volume_mwh": 3281.6
         },
         {
           "charge_mw": 0.0,
@@ -298,13 +298,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 16,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T16:00:00",
-          "volume_mwh": 3530.6
+          "timestamp": "2026-12-25T16:00:00",
+          "volume_mwh": 3385.9
         },
         {
           "charge_mw": 0.0,
@@ -313,13 +313,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6885.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 17,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T17:00:00",
-          "volume_mwh": 3570.3
+          "timestamp": "2026-12-25T17:00:00",
+          "volume_mwh": 3475.0
         },
         {
           "charge_mw": 0.0,
@@ -328,13 +328,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 18,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T18:00:00",
-          "volume_mwh": 3374.8
+          "timestamp": "2026-12-25T18:00:00",
+          "volume_mwh": 3426.2
         },
         {
           "charge_mw": 0.0,
@@ -343,13 +343,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6400.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 19,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T19:00:00",
-          "volume_mwh": 3275.3
+          "timestamp": "2026-12-25T19:00:00",
+          "volume_mwh": 3400.0
         },
         {
           "charge_mw": 0.0,
@@ -358,13 +358,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 20,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T20:00:00",
-          "volume_mwh": 3301.5
+          "timestamp": "2026-12-25T20:00:00",
+          "volume_mwh": 3263.6
         },
         {
           "charge_mw": 0.0,
@@ -373,13 +373,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 21,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T21:00:00",
-          "volume_mwh": 3262.2
+          "timestamp": "2026-12-25T21:00:00",
+          "volume_mwh": 3180.7
         },
         {
           "charge_mw": 0.0,
@@ -388,13 +388,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 22,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T22:00:00",
-          "volume_mwh": 3226.9
+          "timestamp": "2026-12-25T22:00:00",
+          "volume_mwh": 3002.6
         },
         {
           "charge_mw": 0.0,
@@ -403,13 +403,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6285.0,
           "soc_after_mwh": 0.1075,
           "soc_before_mwh": 0.1075,
           "step_index": 23,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T23:00:00",
-          "volume_mwh": 3089.0
+          "timestamp": "2026-12-25T23:00:00",
+          "volume_mwh": 2855.4
         }
       ],
       "label": "100 kW / 215 kWh C&I pack",
@@ -457,8 +457,8 @@
           "soc_before_mwh": 0.5,
           "step_index": 0,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T00:00:00",
-          "volume_mwh": 2938.3
+          "timestamp": "2026-12-25T00:00:00",
+          "volume_mwh": 2661.0
         },
         {
           "charge_mw": 0.0,
@@ -467,13 +467,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6975.0,
+          "price_uah_mwh": 6285.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 1,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T01:00:00",
-          "volume_mwh": 2577.1
+          "timestamp": "2026-12-25T01:00:00",
+          "volume_mwh": 2600.4
         },
         {
           "charge_mw": 0.0,
@@ -482,13 +482,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6375.0,
+          "price_uah_mwh": 6280.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 2,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T02:00:00",
-          "volume_mwh": 2443.4
+          "timestamp": "2026-12-25T02:00:00",
+          "volume_mwh": 2404.0
         },
         {
           "charge_mw": 0.0,
@@ -497,13 +497,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6375.0,
+          "price_uah_mwh": 6280.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 3,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T03:00:00",
-          "volume_mwh": 2360.2
+          "timestamp": "2026-12-25T03:00:00",
+          "volume_mwh": 2249.7
         },
         {
           "charge_mw": 0.0,
@@ -512,13 +512,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6375.0,
+          "price_uah_mwh": 6280.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 4,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T04:00:00",
-          "volume_mwh": 2380.2
+          "timestamp": "2026-12-25T04:00:00",
+          "volume_mwh": 2275.9
         },
         {
           "charge_mw": 0.0,
@@ -527,13 +527,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6375.0,
+          "price_uah_mwh": 6280.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 5,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T05:00:00",
-          "volume_mwh": 2572.3
+          "timestamp": "2026-12-25T05:00:00",
+          "volume_mwh": 2362.9
         },
         {
           "charge_mw": 0.0,
@@ -542,13 +542,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6875.0,
+          "price_uah_mwh": 6285.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 6,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T06:00:00",
-          "volume_mwh": 2880.6
+          "timestamp": "2026-12-25T06:00:00",
+          "volume_mwh": 2635.2
         },
         {
           "charge_mw": 0.0,
@@ -557,13 +557,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6875.0,
+          "price_uah_mwh": 6285.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 7,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T07:00:00",
-          "volume_mwh": 2985.6
+          "timestamp": "2026-12-25T07:00:00",
+          "volume_mwh": 2941.1
         },
         {
           "charge_mw": 0.0,
@@ -572,13 +572,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6885.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 8,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T08:00:00",
-          "volume_mwh": 3478.5
+          "timestamp": "2026-12-25T08:00:00",
+          "volume_mwh": 3328.3
         },
         {
           "charge_mw": 0.0,
@@ -587,13 +587,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6885.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 9,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T09:00:00",
-          "volume_mwh": 3720.2
+          "timestamp": "2026-12-25T09:00:00",
+          "volume_mwh": 3491.3
         },
         {
           "charge_mw": 0.0,
@@ -602,13 +602,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 7980.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 10,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T10:00:00",
-          "volume_mwh": 3718.8
+          "timestamp": "2026-12-25T10:00:00",
+          "volume_mwh": 3508.5
         },
         {
           "charge_mw": 0.0,
@@ -617,13 +617,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 7975.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 11,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T11:00:00",
-          "volume_mwh": 3610.6
+          "timestamp": "2026-12-25T11:00:00",
+          "volume_mwh": 3524.9
         },
         {
           "charge_mw": 0.0,
@@ -632,13 +632,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 7975.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 12,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T12:00:00",
-          "volume_mwh": 3594.9
+          "timestamp": "2026-12-25T12:00:00",
+          "volume_mwh": 3365.3
         },
         {
           "charge_mw": 0.0,
@@ -647,13 +647,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 7975.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 13,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T13:00:00",
-          "volume_mwh": 3549.8
+          "timestamp": "2026-12-25T13:00:00",
+          "volume_mwh": 3403.7
         },
         {
           "charge_mw": 0.0,
@@ -662,13 +662,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6885.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 14,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T14:00:00",
-          "volume_mwh": 3551.2
+          "timestamp": "2026-12-25T14:00:00",
+          "volume_mwh": 3443.3
         },
         {
           "charge_mw": 0.0,
@@ -677,13 +677,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 15,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T15:00:00",
-          "volume_mwh": 3549.1
+          "timestamp": "2026-12-25T15:00:00",
+          "volume_mwh": 3281.6
         },
         {
           "charge_mw": 0.0,
@@ -692,13 +692,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 16,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T16:00:00",
-          "volume_mwh": 3530.6
+          "timestamp": "2026-12-25T16:00:00",
+          "volume_mwh": 3385.9
         },
         {
           "charge_mw": 0.0,
@@ -707,13 +707,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6885.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 17,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T17:00:00",
-          "volume_mwh": 3570.3
+          "timestamp": "2026-12-25T17:00:00",
+          "volume_mwh": 3475.0
         },
         {
           "charge_mw": 0.0,
@@ -722,13 +722,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 18,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T18:00:00",
-          "volume_mwh": 3374.8
+          "timestamp": "2026-12-25T18:00:00",
+          "volume_mwh": 3426.2
         },
         {
           "charge_mw": 0.0,
@@ -737,13 +737,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6400.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 19,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T19:00:00",
-          "volume_mwh": 3275.3
+          "timestamp": "2026-12-25T19:00:00",
+          "volume_mwh": 3400.0
         },
         {
           "charge_mw": 0.0,
@@ -752,13 +752,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 20,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T20:00:00",
-          "volume_mwh": 3301.5
+          "timestamp": "2026-12-25T20:00:00",
+          "volume_mwh": 3263.6
         },
         {
           "charge_mw": 0.0,
@@ -767,13 +767,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6295.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 21,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T21:00:00",
-          "volume_mwh": 3262.2
+          "timestamp": "2026-12-25T21:00:00",
+          "volume_mwh": 3180.7
         },
         {
           "charge_mw": 0.0,
@@ -782,13 +782,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6290.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 22,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T22:00:00",
-          "volume_mwh": 3226.9
+          "timestamp": "2026-12-25T22:00:00",
+          "volume_mwh": 3002.6
         },
         {
           "charge_mw": 0.0,
@@ -797,13 +797,13 @@
           "gross_market_value_uah": 0.0,
           "net_power_mw": 0.0,
           "net_value_uah": 0.0,
-          "price_uah_mwh": 6880.0,
+          "price_uah_mwh": 6285.0,
           "soc_after_mwh": 0.5,
           "soc_before_mwh": 0.5,
           "step_index": 23,
           "throughput_mwh": 0.0,
-          "timestamp": "2026-12-24T23:00:00",
-          "volume_mwh": 3089.0
+          "timestamp": "2026-12-25T23:00:00",
+          "volume_mwh": 2855.4
         }
       ],
       "label": "500 kW / 1 MWh C&I pack",
@@ -826,12 +826,12 @@
   "proposed_bid_status": "not_emitted",
   "schema_version": "ukraine_bess_arbitrage_index.v1",
   "source": {
-    "delivery_date": "2026-12-24",
+    "delivery_date": "2026-12-25",
     "row_count": 24,
     "source_name": "OREE DAM hourly prices",
     "source_scope": "official_observed_hourly_prices_only",
     "source_status": "complete_24_hour_delivery_day",
-    "source_url": "https://www.oree.com.ua/index.php/PXS/get_pxs_hdata/24.12.2026/DAM/2"
+    "source_url": "https://www.oree.com.ua/index.php/PXS/get_pxs_hdata/25.12.2026/DAM/2"
   },
   "summary": {
     "headline_net_value_uah": 0.0,
